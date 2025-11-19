@@ -1,0 +1,115 @@
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #4ffe66, #00f2fe);
+    margin: 0;
+    padding: 0;
+}
+
+.titulo {
+    text-align: center;
+    font-size: 36px;
+    color: white;
+    margin-top: 20px;
+    text-shadow: 0 0 10px #007f06;
+}
+
+.subtitulo {
+    color: white;
+    font-size: 22px;
+    margin-top: 10px;
+}
+
+.contenedor {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.imagen-principal {
+    width: 320px;
+    border-radius: 18px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.4);
+}
+
+.imagen-secundaria {
+    display: block;
+    width: 250px;
+    margin: 0 auto;
+    border-radius: 18px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+}
+
+.botones {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+}
+
+.btn {
+    background: #005bbb;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 12px;
+    font-size: 20px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+    background: #003f7f;
+}
+
+.formulario {
+    width: 380px;
+    background: white;
+    padding: 25px;
+    margin: 25px auto;
+    border-radius: 18px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 2px solid #4facfe;
+}
+
+textarea {
+    height: 90px;
+}
+
+.btn-enviar {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #00a2ff;
+    color: white;
+    border-radius: 10px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-enviar:hover {
+    background: #007fcc;
+    transform: scale(1.05);
+}
+
+.animar {
+    animation: fade 1.2s ease;
+}
+
+@keyframes fade {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.nav-links {
+    text-align: center;
+    margin-bottom: 25px;
+}

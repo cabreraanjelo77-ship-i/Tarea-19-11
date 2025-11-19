@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Encuesta</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+    <h1 class="titulo animar">Encuesta de Opiniones</h1>
+
+    <img src="https://images.unsplash.com/photo-1515169067865-5387ec356754" class="imagen-secundaria animar" />
+
+    <form class="formulario animar">
+        <label>Gustos Musicales:</label>
+        <input name="musica" type="text" />
+
+        <label>Gustos deportivos:</label>
+        <input name="deportes" type="text" />
+
+        <label>Nivel de estudios:</label>
+        <select name="estudios">
+            <option>Primaria</option>
+            <option>Secundaria</option>
+            <option>Universitario</option>
+            <option>Postgrado</option>
+        </select>
+
+        <label>Situación laboral:</label>
+        <select name="laboral">
+            <option>Empleado</option>
+            <option>Desempleado</option>
+            <option>Independiente</option>
+            <option>Estudiante</option>
+        </select>
+
+        <label>Opiniones adicionales:</label>
+        <textarea name="comentarios"></textarea>
+
+        <button type="submit" class="btn-enviar">Enviar</button>
+    </form>
+
+    <div class="nav-links">
+        <a href="index.html" class="btn">Inicio</a>
+        <a href="datos.html" class="btn">Datos Personales</a>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

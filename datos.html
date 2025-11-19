@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Datos Personales</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+    <h1 class="titulo animar">Formulario de Datos Personales</h1>
+
+    <img src="imagenes/Pedro Martinez.jpg" class="imagen-secundaria animar" />
+
+    <form class="formulario animar">
+        <label>CI:</label>
+        <input name="ci" type="text" required />
+
+        <label>Nombre:</label>
+        <input name="nombre" type="text" required />
+
+        <label>Apellido:</label>
+        <input name="apellido" type="text" required />
+
+        <label>Dirección:</label>
+        <input name="direccion" type="text" />
+
+        <label>Sexo:</label>
+        <select name="sexo">
+            <option>Masculino</option>
+            <option>Femenino</option>
+            <option>Otro</option>
+        </select>
+
+        <label>Ciudad:</label>
+        <input name="ciudad" type="text" />
+
+        <label>Teléfono:</label>
+        <input name="telefono" type="tel" />
+
+        <label>Fecha de nacimiento:</label>
+        <input name="fecha_nacimiento" type="date" />
+
+        <label>Correo:</label>
+        <input name="correo" type="email" />
+
+        <button type="submit" class="btn-enviar">Enviar</button>
+    </form>
+
+    <div class="nav-links">
+        <a href="index.html" class="btn">Inicio</a>
+        <a href="encuesta.html" class="btn">Encuesta</a>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
